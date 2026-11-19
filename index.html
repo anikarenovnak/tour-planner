@@ -508,7 +508,7 @@ button[disabled].clearbtn,#clearAll[disabled]{opacity:.4;cursor:not-allowed;poin
 const TOUR = (new URLSearchParams(location.search).get("tour") || "").replace(/[^a-z0-9-]/gi, "");
 // Self-update: every open copy checks for a newer published version and reloads into it,
 // so an old copy can never keep saving with old rules. publish.sh stamps APP_V.
-const APP_V = "1794543988";
+const APP_V = "1795114763";
 async function checkUpdate() {
   if (APP_V === "dev") return;
   try {
@@ -1197,7 +1197,11 @@ function renderDay(day) {
   $("#dayEyebrow").textContent = dayISO(day, st) ? new Date(dayISO(day, st) + "T12:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }) : `Day ${day}`;
   $("#dayTitle").textContent = `Day ${day} tour`;
   if (!st.start) { $("#timeline").innerHTML = placeCard({ type: "start", t: toMin(st.dayStart[day - 1]), place: null }, day); $("#dayStats").innerHTML = ""; $("#dayToolbar").innerHTML = ""; $("#dayBanner").innerHTML = `<div class="banner"><b>Add your starting address</b> <span class="muted">to build the schedule.</span></div>`; return; }
-  if (!plan || !plan.order.length) { $("#timeline").innerHTML = `<div class="empty">No homes on this day yet.</div>`; $("#dayStats").innerHTML = ""; $("#dayToolbar").innerHTML = ""; $("#dayBanner").innerHTML = ""; return; }
+  if (!plan || !plan.order.length) {
+    const nt = S.homes.filter(h => h.toured && h.toured.day === day).length;
+    const other = day === 1 && S.settings.days === 2 && PLAN[2] && PLAN[2].order.length ? 2 : day === 2 && PLAN[1] && PLAN[1].order.length ? 1 : 0;
+    $("#timeline").innerHTML = `<div class="empty">${nt ? `All ${nt} home${nt === 1 ? "" : "s"} on this day ${nt === 1 ? "was" : "were"} toured and moved to the Toured tab.` : "No homes on this day yet."}
+      <div style="margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap">${other ? `<button class="btn gold small" data-tab="day${other}">See Day ${other} (${PLAN[other].order.length} homes)</button>` : ""}${nt ? `<button class="btn small" data-tab="toured">See toured homes</button>` : ""}</div></div>`; $("#dayStats").innerHTML = ""; $("#dayToolbar").innerHTML = ""; $("#dayBanner").innerHTML = ""; return; }
   const s = dayStats(plan);
   $("#dayStats").innerHTML = `
     <div><b>${s.stops}</b><span>Homes</span></div>
@@ -1828,7 +1832,7 @@ async function addFromDay() {
 }
 $("#dayAddGo").onclick = addFromDay;
 $("#dayAddInput").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); addFromDay(); } });
-$("#goDay1").onclick = () => { S.tab = "day1"; save(); render(); scrollTo(0, 0); };
+$("#goDay1").onclick = () => { const d = [1, 2].find(d => d <= S.settings.days && PLAN[d] && PLAN[d].order.length) || 1; S.tab = "day" + d; save(); render(); scrollTo(0, 0); };
 $("#loadSample").onclick = () => { S = freshState(); S.tab = "setup"; replan(); };
 let clearArmed = false;
 $("#clearAll").onclick = () => {
