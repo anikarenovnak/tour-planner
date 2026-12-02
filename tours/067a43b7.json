@@ -1,0 +1,190 @@
+{
+ "name": "4545 Vereda comps tour (similar detached homes)",
+ "days": 1,
+ "dayStart": [
+  "10:00"
+ ],
+ "start": {
+  "label": "4545 Vereda Mar De Ponderosa, San Diego (start)",
+  "lat": 32.9215301,
+  "lng": -117.2171612
+ },
+ "homes": [
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/TiKgOp4-4Zj",
+   "address": "5815 Gablewood Way",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Bridle Ridge (Carmel Country Highlands)",
+   "lat": 32.927252300266,
+   "lng": -117.192351577977,
+   "price": 2180000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2353,
+   "yearBuilt": 2010,
+   "lot": "5,430 sq ft",
+   "parking": "3-car garage",
+   "hoa": "$68/mo",
+   "dom": 7,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Sez Sezer (listing agent)",
+   "brokerage": "",
+   "contact": "Sez Sezer (listing agent)",
+   "phone": "8584366585",
+   "showing": "PENDING: drive-by / exterior only unless the agent allows a preview. Call or text the listing agent.",
+   "summary": "Pending in 7 days at $2,180,000. 4 bd / 3 ba, 2,353 sq ft, built 2010, canyon views, pool, 3-car garage. Same side of SR-56 as the subject.",
+   "highlights": [
+    "Open canyon views",
+    "Calacatta marble island, quartz counters",
+    "Pool",
+    "3-car garage"
+   ],
+   "concerns": [
+    "Newer (2010) with a pool and view: a step above the subject",
+    "Pending price is the asking price; the contract price isn't public yet"
+   ],
+   "questions": [
+    "What did it go under contract for?",
+    "How many offers?"
+   ],
+   "yard": "Canyon-view yard with pool",
+   "pin": 1,
+   "status": "Pending"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/TUynB2cGvle",
+   "address": "12503 Carmel Canyon Road",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Carmel Village (Carmel Valley)",
+   "lat": 32.945323011648,
+   "lng": -117.21693695718,
+   "price": 1849000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2328,
+   "yearBuilt": 2000,
+   "lot": "4,557 sq ft",
+   "parking": "2-car garage",
+   "hoa": "$105/mo",
+   "dom": 5,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Listing agent (see MLS link)",
+   "brokerage": "",
+   "contact": "Listing agent (see MLS link)",
+   "phone": "",
+   "showing": "PENDING: drive-by / exterior only unless the agent allows a preview.",
+   "summary": "Pending in 5 days at $1,849,000. 4 bd / 3 ba, 2,328 sq ft, built 2000 (same year as the subject), remodeled, owned solar.",
+   "highlights": [
+    "Remodeled, contemporary finishes",
+    "Main-level bedroom + bath",
+    "Owned solar",
+    "Family-size backyard"
+   ],
+   "concerns": [
+    "North of SR-56 (Carmel Valley, not Torrey Hills)",
+    "2-car garage vs the subject's 3"
+   ],
+   "questions": [
+    "Contract price vs $1,849,000 asking?",
+    "How many offers in 5 days?"
+   ],
+   "yard": "Family-size backyard",
+   "pin": 2,
+   "status": "Pending"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/TmcW_JncjQv",
+   "address": "4246 Cordobes Cv",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Carmel Valley",
+   "lat": 32.943239158199,
+   "lng": -117.223714219899,
+   "price": 2295000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2056,
+   "yearBuilt": 1987,
+   "lot": "7,447 sq ft",
+   "parking": "2-car garage",
+   "hoa": "$0",
+   "dom": 26,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Christy Littlemore (2nd listing agent)",
+   "brokerage": "",
+   "contact": "Christy Littlemore (2nd listing agent)",
+   "phone": "8582203003",
+   "showing": "ACTIVE: call/text the agent to book a showing.",
+   "summary": "Active at $2,295,000, 26 days. 3 bd / 3 ba, 2,056 sq ft, built 1987, no HOA, larger 7,447 sq ft lot.",
+   "highlights": [
+    "Vaulted ceilings, lots of light",
+    "Wide-plank floors",
+    "No HOA",
+    "Bigger lot"
+   ],
+   "concerns": [
+    "Asking $296K more than our planned list with 1 fewer bedroom and 400 sq ft less",
+    "13 years older than the subject"
+   ],
+   "questions": [
+    "Any offers or price cut planned after 26 days?",
+    "Showing traffic so far?"
+   ],
+   "yard": "Backyard patio off the family room",
+   "pin": 3,
+   "status": "Active"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/LXtfxL3ajkB",
+   "address": "13083 Caminito Pointe Del Mar",
+   "city": "San Diego (Del Mar)",
+   "zip": "92014",
+   "area": "Del Mar Heights, gated, west of I-5",
+   "lat": 32.933776972606,
+   "lng": -117.242525877502,
+   "price": 2299000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2150,
+   "yearBuilt": 1985,
+   "lot": "",
+   "parking": "2-car garage",
+   "hoa": "$570/mo",
+   "dom": 23,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Listing agent (see MLS link)",
+   "brokerage": "",
+   "contact": "Listing agent (see MLS link)",
+   "phone": "",
+   "showing": "PENDING: gated community; exterior only unless the agent allows a preview.",
+   "summary": "Pending in 23 days at $2,299,000. 3 bd / 3 ba, 2,150 sq ft, built 1985, former model home, fully redone, gated, walk to Torrey Pines beach.",
+   "highlights": [
+    "Former model home, redone top to bottom",
+    "Upgraded kitchen, Hansgrohe fixtures, new floors",
+    "Gated, walk to the beach",
+    "Community pool/spa"
+   ],
+   "concerns": [
+    "Different market: west of I-5, 92014 Del Mar, gated near the beach",
+    "$570/mo HOA"
+   ],
+   "questions": [
+    "Contract price vs asking?",
+    "What drew buyers: location or the remodel?"
+   ],
+   "yard": "Coastal community setting",
+   "pin": 4,
+   "status": "Pending"
+  }
+ ]
+}
