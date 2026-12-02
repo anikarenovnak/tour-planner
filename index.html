@@ -508,7 +508,7 @@ button[disabled].clearbtn,#clearAll[disabled]{opacity:.4;cursor:not-allowed;poin
 const TOUR = (new URLSearchParams(location.search).get("tour") || "").replace(/[^a-z0-9-]/gi, "");
 // Self-update: every open copy checks for a newer published version and reloads into it,
 // so an old copy can never keep saving with old rules. publish.sh stamps APP_V.
-const APP_V = "1796246454";
+const APP_V = "1796246758";
 async function checkUpdate() {
   if (APP_V === "dev") return;
   try {
@@ -1303,7 +1303,7 @@ function placeCard(x, day) {
       <div class="status muted small" id="tlStatus">${esc(PLACEMSG)}</div></div>`;
   const label = x.place ? shortPlace(x.place) : "Add a starting address";
   return `<div class="tl-item"><div class="tl-time">${fmt(x.t)}</div><div class="tl-rail"><span class="node flag"></span></div>
-    <div class="tl-body"><div class="plain ${open ? "editing" : ""}"><div class="cardhead"><div style="min-width:0"><div class="eyebrow">${isStart ? `Start · ${fmt(x.t)}` : "Back"}</div><div class="a1">${esc(label)}</div></div>
+    <div class="tl-body"><div class="plain ${open ? "editing" : ""}"><div class="cardhead"><div style="min-width:0"><div class="eyebrow">${isStart ? `Start · ${fmt(x.t)}` : "Back"}</div><div class="a1">${esc(label)}</div>${x.place && x.place.url ? `<div class="small" style="margin-top:4px">${x.place.photo ? `<img src="${esc(x.place.photo)}" alt="" style="display:block;width:100%;max-width:260px;border-radius:8px;margin:4px 0 6px">` : ""}<a href="${esc(x.place.url)}" target="_blank" rel="noopener">${esc(x.place.urlLabel || "View listing & photos")}</a></div>` : ""}</div>
       ${isStart && !st.start ? "" : `<button class="btn ghost small" data-edit="${key}">${open ? "Done" : "Edit"}</button>`}</div>${form}</div></div></div>`;
 }
 function tlItem(x, day, next) {
