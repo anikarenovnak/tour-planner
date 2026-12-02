@@ -1,5 +1,5 @@
 {
- "name": "4545 Vereda comps tour (similar detached homes)",
+ "name": "Comps tour from 4545 Vereda (10 similar actives + pendings)",
  "days": 1,
  "dayStart": [
   "10:00"
@@ -10,6 +10,94 @@
   "lng": -117.2171612
  },
  "homes": [
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/GswDC66hu_6",
+   "address": "10943 Vereda Sol Del Dios",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Torrey Hills (St. Augustine), same community",
+   "price": 2688000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2895,
+   "yearBuilt": 2001,
+   "lot": "5,359 sq ft",
+   "parking": "3-car garage",
+   "hoa": "$28/mo",
+   "dom": 55,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Listing agent (see MLS link)",
+   "brokerage": "",
+   "contact": "Listing agent (see MLS link)",
+   "phone": "",
+   "showing": "ACTIVE: book through the listing agent.",
+   "summary": "Active at $2,688,000, 55 days, no price cut. 4 bd / 3 ba, 2,895 sq ft (18% bigger), built 2001. Remodeled with an expanded floor plan (loft/media room, combined great room). The closest competitor, 0.4 mi away.",
+   "highlights": [
+    "Same community and schools as the subject",
+    "Remodeled, expanded floor plan",
+    "Loft/media room",
+    "3-car garage"
+   ],
+   "concerns": [
+    "Bigger and fully remodeled: a ceiling, not a comp",
+    "No offer in 55 days at $2.69M"
+   ],
+   "questions": [
+    "Any offers or a price cut coming?",
+    "Showing traffic?"
+   ],
+   "yard": "Courtyards",
+   "lat": 32.9163361,
+   "lng": -117.2152655,
+   "pin": 1,
+   "status": "Active"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/F8aq1Z_W_w9",
+   "address": "6545 Windward Ridge Way",
+   "city": "San Diego",
+   "zip": "92121",
+   "area": "Pacific Ridge (Sorrento Valley)",
+   "price": 1599999,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2527,
+   "yearBuilt": 1999,
+   "lot": "4,478 sq ft",
+   "parking": "3-car garage",
+   "hoa": "$96/mo",
+   "dom": 20,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Richard (listing agent)",
+   "brokerage": "",
+   "contact": "Richard (listing agent)",
+   "phone": "6195723398",
+   "showing": "ACTIVE: call the agent to book.",
+   "summary": "Active at $1,599,999, 76 days total. 4 bd + optional 5th / 3 ba, 2,527 sq ft, built 1999, 3-car garage. Physically the closest match, but Pacific Ridge sells about 40% below Torrey Hills.",
+   "highlights": [
+    "Same size and era as the subject",
+    "Main-level bedroom + bath",
+    "Vaulted ceilings",
+    "3-car garage"
+   ],
+   "concerns": [
+    "Different market (Sorrento Valley, 92121): price is not comparable",
+    "76 days on market"
+   ],
+   "questions": [
+    "Offers so far?",
+    "Why the long market time?"
+   ],
+   "yard": "Standard backyard",
+   "lat": 32.919978187093,
+   "lng": -117.181141630475,
+   "pin": 2,
+   "status": "Active"
+  },
   {
    "url": "https://zsvc.paragon.ice.com/s/goto/TiKgOp4-4Zj",
    "address": "5815 Gablewood Way",
@@ -51,7 +139,7 @@
     "How many offers?"
    ],
    "yard": "Canyon-view yard with pool",
-   "pin": 1,
+   "pin": 3,
    "status": "Pending"
   },
   {
@@ -95,7 +183,7 @@
     "How many offers in 5 days?"
    ],
    "yard": "Family-size backyard",
-   "pin": 2,
+   "pin": 4,
    "status": "Pending"
   },
   {
@@ -139,7 +227,7 @@
     "Showing traffic so far?"
    ],
    "yard": "Backyard patio off the family room",
-   "pin": 3,
+   "pin": 5,
    "status": "Active"
   },
   {
@@ -183,7 +271,181 @@
     "What drew buyers: location or the remodel?"
    ],
    "yard": "Coastal community setting",
-   "pin": 4,
+   "pin": 6,
+   "status": "Pending"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/FUXeYf8hxnY",
+   "address": "2499 Vantage Way",
+   "city": "San Diego",
+   "zip": "92014",
+   "area": "Del Mar (92014), west of I-5",
+   "price": 2850000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2522,
+   "yearBuilt": 1969,
+   "lot": "9,583 sq ft corner lot",
+   "parking": "2-car garage",
+   "hoa": "$0",
+   "dom": 9,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Listing agent (see MLS link)",
+   "brokerage": "",
+   "contact": "Listing agent (see MLS link)",
+   "phone": "",
+   "showing": "PENDING: exterior / drive-by only.",
+   "summary": "Pending in 9 days at $2,850,000. 3 bd / 3 ba, 2,522 sq ft, built 1969, pool, view, corner lot. Freshly refreshed (paint, finishes, carpet).",
+   "highlights": [
+    "Pool and view",
+    "Corner lot, no HOA",
+    "Vaulted beamed ceilings, hardwood"
+   ],
+   "concerns": [
+    "Different market: Del Mar, west of I-5",
+    "Older (1969), 3 bedrooms"
+   ],
+   "questions": [
+    "Contract price?"
+   ],
+   "yard": "Corner lot with pool",
+   "lat": 32.955801931884,
+   "lng": -117.249410249251,
+   "pin": 7,
+   "status": "Pending"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/Gtm_3QMMmVG",
+   "address": "5140 Via Avante",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Senterra (Villages of Fairbanks Ranch), gated",
+   "price": 2499999,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2517,
+   "yearBuilt": 1988,
+   "lot": "",
+   "parking": "3-car garage",
+   "hoa": "$590/mo",
+   "dom": 48,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Mike (listing agent, see MLS link)",
+   "brokerage": "",
+   "contact": "Mike (listing agent, see MLS link)",
+   "phone": "",
+   "showing": "ACTIVE: gated, book through the listing agent.",
+   "summary": "Active at $2,499,999, 48 days; agent says sellers are motivated. 4 bd / 3 ba, 2,517 sq ft, built 1988, heated saltwater pool + spa, owned solar, primary suite takes the whole upper level.",
+   "highlights": [
+    "Gated community",
+    "Pool + spa, owned solar",
+    "Primary suite upstairs, 3 bedrooms down",
+    "3-car garage"
+   ],
+   "concerns": [
+    "Gated, $590/mo HOA",
+    "Solana Santa Fe school district (different elementary district)"
+   ],
+   "questions": [
+    "How flexible are the sellers?",
+    "Offers so far?"
+   ],
+   "yard": "Saltwater pool and spa",
+   "lat": 32.9725902,
+   "lng": -117.2079804,
+   "pin": 8,
+   "status": "Active"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/KksxMauObgP",
+   "address": "5360 Vista Del Dios",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Villages of Fairbanks, gated",
+   "price": 2499000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2302,
+   "yearBuilt": 1990,
+   "lot": "",
+   "parking": "2-car garage",
+   "hoa": "$592/mo",
+   "dom": 37,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Listing agent (see MLS link)",
+   "brokerage": "",
+   "contact": "Listing agent (see MLS link)",
+   "phone": "",
+   "showing": "ACTIVE: vacant, book through the listing agent.",
+   "summary": "Active at $2,499,000 (cut from $2,595,000), 37 days. Single-level, 3 bd + office (4th bedroom converted) / 2.5 ba, 2,302 sq ft, built 1990. New roof + owned solar (2023), engineered hardwood, new windows.",
+   "highlights": [
+    "Single-level living",
+    "Owned solar + new roof (2023)",
+    "Remodeled baths, engineered hardwood",
+    "Vacant, easy to show"
+   ],
+   "concerns": [
+    "Single-story and gated: a different buyer than the subject",
+    "Price already cut once"
+   ],
+   "questions": [
+    "Room for another cut?",
+    "Offers so far?"
+   ],
+   "yard": "New pavers, view",
+   "lat": 32.9748699,
+   "lng": -117.202979,
+   "pin": 9,
+   "status": "Active"
+  },
+  {
+   "url": "https://zsvc.paragon.ice.com/s/goto/FyxLgrwpMHE",
+   "address": "13160 Chambord Way",
+   "city": "San Diego",
+   "zip": "92130",
+   "area": "Pacific Highlands Ranch",
+   "price": 2349999,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2673,
+   "yearBuilt": 2006,
+   "lot": "6,140 sq ft",
+   "parking": "3-car tandem garage",
+   "hoa": "$121/mo",
+   "dom": 2,
+   "mls": "",
+   "openHouse": "Check before going",
+   "photo": "",
+   "agent": "Dimple (listing agent)",
+   "brokerage": "",
+   "contact": "Dimple (listing agent)",
+   "phone": "8584727913",
+   "showing": "PENDING: exterior / drive-by unless the agent allows a preview.",
+   "summary": "Pending in 2 days at $2,349,999. 4 bd / 3 ba + loft, 2,673 sq ft, built 2006. Main-level bedroom, big landscaped yard with fireplace and BBQ.",
+   "highlights": [
+    "Pending in 2 days",
+    "Main-level bedroom + bath",
+    "Loft upstairs",
+    "Outdoor fireplace, BBQ, bar"
+   ],
+   "concerns": [
+    "6 years newer, bigger lot",
+    "Pacific Highlands Ranch, north of SR-56"
+   ],
+   "questions": [
+    "Contract price vs asking?",
+    "How many offers?"
+   ],
+   "yard": "Paver patio, stacked-stone fireplace, built-in BBQ",
+   "lat": 32.959217828535,
+   "lng": -117.197610132781,
+   "pin": 10,
    "status": "Pending"
   }
  ]
